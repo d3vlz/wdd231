@@ -1,0 +1,367 @@
+/* Tablet and Desktop Styles */
+@media (min-width: 768px) {
+    
+    /* Header adjustments for larger screens */
+    .header-content {
+        padding: 1.5rem 2rem;
+    }
+    
+    .site-name {
+        font-size: 1.5rem;
+    }
+    
+    /* Hide hamburger menu on larger screens */
+    .hamburger {
+        display: none;
+    }
+    
+    /* Navigation for larger screens - Elegant design */
+    nav {
+        background-color: var(--light-bg);
+        max-height: none;
+        overflow: visible;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+        border-top: none;
+    }
+    
+    .nav-list {
+        display: flex;
+        justify-content: flex-start;
+        align-items: stretch;
+        padding: 0;
+        max-width: 1200px;
+        margin: 0 auto;
+        height: 3.5rem;
+    }
+    
+    .nav-list li {
+        border-bottom: none;
+        margin: 0;
+        display: flex;
+    }
+    
+    .nav-link {
+        padding: 0 1.75rem;
+        position: relative;
+        color: var(--text-muted);
+        font-weight: 400;
+        font-size: 0.925rem;
+        transition: all 0.2s ease;
+        border-bottom: none;
+        display: flex;
+        align-items: center;
+        border-top: 3px solid transparent;
+        margin-top: -1px;
+    }
+    
+    .nav-link:hover {
+        color: var(--text-color);
+        background-color: var(--light-bg);
+    }
+    
+    .nav-link.active {
+        color: var(--primary-color);
+        border-top-color: var(--primary-color);
+        font-weight: 500;
+        background-color: var(--hover-bg);
+    }
+    
+    /* Main content adjustments */
+    main {
+        padding: 2rem;
+    }
+    
+    h1 {
+        font-size: 2.5rem;
+        margin-bottom: 2rem;
+    }
+    
+    section {
+        margin-bottom: 4rem;
+    }
+    
+    /* About and Photo sections side by side - Using flexbox container */
+    main {
+        display: flex;
+        flex-wrap: wrap;
+    }
+    
+    main h1 {
+        width: 100%;
+        flex-shrink: 0;
+    }
+    
+    .about-section {
+        width: 65%;
+        margin-right: 2%;
+        margin-bottom: 3rem;
+        display: flex;
+        flex-direction: column;
+        align-self: stretch;
+    }
+    
+    .photo-section {
+        width: 33%;
+        margin-bottom: 3rem;
+        display: flex;
+        flex-direction: column;
+        align-self: stretch;
+    }
+    
+    .about-section p {
+        flex-grow: 1;
+    }
+    
+    .photo-section .photo-placeholder {
+        flex-grow: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .courses-section {
+        width: 100%;
+        flex-shrink: 0;
+    }
+    
+    section h2 {
+        font-size: 1.5rem;
+        padding: 1.5rem;
+    }
+    
+    section p,
+    section > div {
+        padding: 1.5rem;
+    }
+    
+    /* Courses section grid for larger screens */
+    .courses-container {
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 1.5rem;
+    }
+    
+    .course-card {
+        padding: 1.5rem;
+    }
+    
+    .course-title {
+        font-size: 1.2rem;
+    }
+    
+    .course-description {
+        font-size: 1rem;
+    }
+    
+    /* Filter buttons layout */
+    .filter-buttons {
+        justify-content: center;
+        gap: 1rem;
+    }
+    
+    .filter-btn {
+        flex: none;
+        min-width: 120px;
+        padding: 0.75rem 1.5rem;
+        font-size: 1rem;
+    }
+    
+    /* Photo section improvements */
+    .photo-placeholder {
+        padding: 2.5rem;
+    }
+    
+    .student-photo {
+        width: 300px;
+        height: 300px;
+    }
+    
+    /* Footer adjustments */
+    .footer-content {
+        padding: 3rem 2rem;
+    }
+    
+    .social-links {
+        gap: 1.5rem;
+        margin-bottom: 2rem;
+    }
+    
+    .social-links a {
+        padding: 0.75rem;
+    }
+    
+    .social-links a:hover {
+        background-color: rgba(255, 255, 255, 0.2);
+    }
+    
+    .copyright {
+        font-size: 1rem;
+    }
+    
+    #lastModified {
+        font-size: 0.9rem;
+    }
+}
+
+/* Large Desktop Styles */
+@media (min-width: 1024px) {
+    
+    /* Enhanced header for large screens */
+    .header-content {
+        padding: 2rem;
+        gap: 4rem;
+    }
+    
+    .site-name {
+        font-size: 1.75rem;
+    }
+    
+    /* Flat navigation for large screens */
+    .nav-link {
+        padding: 1rem 2rem;
+        font-size: 1rem;
+        margin: 0;
+    }
+    
+    /* Main content with better spacing */
+    main {
+        padding: 3rem 2rem;
+    }
+    
+    h1 {
+        font-size: 3.5rem;
+        margin-bottom: 4rem;
+    }
+    
+    /* Three-column grid for courses on large screens */
+    .courses-container {
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+        gap: 2rem;
+    }
+    
+    .course-card {
+        padding: 2rem;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    
+    .course-card:hover {
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        border-color: var(--primary-color);
+    }
+    
+    /* Better spacing for sections */
+    section {
+        margin-bottom: 5rem;
+    }
+    
+    section h2 {
+        font-size: 1.75rem;
+        padding: 2rem;
+    }
+    
+    section p,
+    section > div {
+        padding: 2rem;
+    }
+    
+    
+    /* Footer enhancements */
+    .footer-content {
+        padding: 4rem 2rem;
+    }
+    
+    .social-links {
+        gap: 2rem;
+        margin-bottom: 2.5rem;
+    }
+    
+    .social-links a {
+        padding: 1rem;
+    }
+    
+    .social-links a:hover {
+        background-color: rgba(255, 255, 255, 0.2);
+    }
+}
+
+/* Extra Large Screens */
+@media (min-width: 1440px) {
+    
+    /* Limit max width and center content */
+    .header-content,
+    main,
+    .footer-content {
+        max-width: 1400px;
+    }
+    
+    /* Four-column grid for very large screens */
+    .courses-container {
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        max-width: 1300px;
+        margin: 0 auto;
+    }
+    
+    h1 {
+        font-size: 4rem;
+    }
+    
+    section h2 {
+        font-size: 2rem;
+    }
+}
+
+/* Print Styles */
+@media print {
+    * {
+        box-shadow: none !important;
+        text-shadow: none !important;
+    }
+    
+    body {
+        background: white;
+        color: black;
+        font-size: 12pt;
+        line-height: 1.4;
+    }
+    
+    header,
+    nav,
+    .hamburger,
+    .filter-buttons,
+    .social-links {
+        display: none;
+    }
+    
+    main {
+        margin: 0;
+        padding: 0;
+        max-width: none;
+    }
+    
+    section {
+        break-inside: avoid;
+        margin-bottom: 1rem;
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+    
+    .course-card {
+        break-inside: avoid;
+        border: 1px solid #ddd;
+        margin-bottom: 0.5rem;
+        padding: 0.5rem;
+    }
+    
+    .courses-container {
+        display: block;
+    }
+    
+    a {
+        text-decoration: underline;
+        color: black;
+    }
+    
+    a[href^="http"]:after {
+        content: " (" attr(href) ")";
+        font-size: 0.8em;
+    }
+}
